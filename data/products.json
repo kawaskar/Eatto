@@ -1,0 +1,1447 @@
+{
+  "millets": [
+    {
+      "id": "multi",
+      "name": "Multi Millet",
+      "local": "Five-grain blend",
+      "note": "Foxtail, finger, little, barnyard and kodo in one strand — the broadest nutrient spread we make."
+    },
+    {
+      "id": "foxtail",
+      "name": "Foxtail Millet",
+      "local": "Thinai · Kangni",
+      "note": "The highest protein of the small millets, and slow to release its carbohydrate."
+    },
+    {
+      "id": "finger",
+      "name": "Finger Millet",
+      "local": "Ragi · Nachni",
+      "note": "Among the richest plant sources of calcium — roughly ten times that of wheat flour."
+    },
+    {
+      "id": "little",
+      "name": "Little Millet",
+      "local": "Samai · Kutki",
+      "note": "Dense in fibre and iron, with a soft strand that suits younger eaters."
+    },
+    {
+      "id": "barnyard",
+      "name": "Barnyard Millet",
+      "local": "Kuthiraivali",
+      "note": "The lowest-calorie millet on our list and the highest in dietary fibre."
+    },
+    {
+      "id": "kodo",
+      "name": "Kodo Millet",
+      "local": "Varagu · Kodra",
+      "note": "High fibre with a firm, nutty strand that holds up to a hot wok."
+    },
+    {
+      "id": "pearl",
+      "name": "Pearl Millet",
+      "local": "Bajra",
+      "note": "Iron-dense and robust — the millet that makes the sturdiest wide ribbon."
+    }
+  ],
+  "collections": [
+    {
+      "id": "instant",
+      "name": "Instant Millet Noodles",
+      "shortName": "Instant",
+      "slug": "instant-millet-noodles",
+      "icon": "⚡",
+      "h1": "Instant Millet Noodles with Masala",
+      "title": "Instant Millet Noodles with Masala — Ready in 4 Minutes",
+      "metaDescription": "Buy instant millet noodles with masala online. 100% millet, gluten free, no maida, no palm oil, air-dried not fried. Ready in 4 minutes.",
+      "intro": "100% millet, air-dried instead of fried, with a masala sachet ground in our own unit. Four minutes, no maida, no palm oil.",
+      "copy": "An instant noodle is where most millet claims fall apart. Extruding pure millet into a cake that survives drying, packing and a four-minute boil is genuinely difficult, which is why almost every 'millet' instant pack on the shelf is 30 to 40 percent millet with refined wheat flour holding it together. Ours are 100 percent millet, bound by hydrothermal treatment of the millet starch itself rather than by added gluten, which also makes this the only line we make that is naturally gluten free across every flavour. The cake is air-dried in a hot-air tunnel rather than deep-fried in palm oil, so fat lands between 3 and 4 grams a serving instead of the 15 to 17 typical of a fried cake. Cook time is four minutes rather than three, because wholegrain needs the extra minute to hydrate properly.",
+      "faq": [
+        {
+          "q": "Are these really 100% millet?",
+          "a": "Yes. Every instant flavour in this range is milled entirely from millet with no wheat flour, no maida and no rice flour used as a filler. The millet percentage is printed on the front of each pack and listed on each product page."
+        },
+        {
+          "q": "Are instant millet noodles fried?",
+          "a": "No. The cake is air-dried in a hot-air tunnel, which is why fat sits at 3 to 4 grams a serving. Conventional fried instant noodles typically carry 15 to 17 grams."
+        },
+        {
+          "q": "Do instant millet noodles take longer to cook?",
+          "a": "Four minutes instead of three. Wholegrain millet absorbs water more slowly than refined flour, and pulling them at three minutes leaves a chalky core."
+        }
+      ]
+    },
+    {
+      "id": "hakka",
+      "name": "Hakka Millet Noodles",
+      "shortName": "Hakka",
+      "slug": "hakka-millet-noodles",
+      "icon": "🥢",
+      "h1": "Hakka Millet Noodles with Masala",
+      "title": "Hakka Millet Noodles with Masala — Wok-Ready, Non-Sticky",
+      "metaDescription": "Buy Hakka millet noodles with masala online. Steam-set millet strands that stay separate in the wok, with a Hakka masala sachet included.",
+      "intro": "Thin, steam-set millet strands that stay separate in a hot wok, with a Hakka masala sachet built to bloom in oil.",
+      "copy": "Hakka noodles have to survive a screaming pan without collapsing into a single mass, and wholegrain millet makes that harder than it is with refined wheat — millet has no gluten network to hold a thin strand together under agitation. We solve it by steam-setting the strand before drying, which gelatinises the surface starch and locks the shape, then keeping the strand slightly thicker than a conventional Hakka noodle so it survives the toss. Two flavours in this range use a small percentage of whole wheat as a binder and are clearly marked as containing gluten; two are 100 percent millet and gluten free. The masala sachet is a wok blend, meant to be bloomed in hot oil rather than stirred into water.",
+      "faq": [
+        {
+          "q": "Will millet Hakka noodles turn sticky?",
+          "a": "Not if you drain them and rinse under cold running water for ten seconds. That stops the cooking and washes off surface starch. It is step two on every pack for a reason."
+        },
+        {
+          "q": "Are all Hakka flavours gluten free?",
+          "a": "No. The Foxtail and Kodo variants are 100% millet and gluten free. The Multi Millet and Ragi variants use whole wheat as a binder for a springier strand and contain gluten. Every product page states which."
+        },
+        {
+          "q": "Do I need to add soy sauce or vinegar?",
+          "a": "No. The sachet already carries soy and vinegar solids along with the spice. Add more only if you want to push it further."
+        }
+      ]
+    },
+    {
+      "id": "belt",
+      "name": "Belt Millet Noodles",
+      "shortName": "Belt",
+      "slug": "belt-millet-noodles",
+      "icon": "🎗️",
+      "h1": "Belt Millet Noodles with Masala",
+      "title": "Belt Millet Noodles with Masala — Wide Ribbon Noodles",
+      "metaDescription": "Buy belt millet noodles with masala online. Wide 18 mm wholegrain millet ribbons with coarse masala that clings. High fibre, no maida.",
+      "intro": "Wide 18 mm wholegrain ribbons. More surface area, more masala per bite, and a chew that keeps children at the table.",
+      "copy": "Belt noodles are cut at 18 millimetres across and rolled to just under 2 millimetres thick, giving roughly four times the surface area of a round strand. That matters twice over here. Practically, a coarse masala needs somewhere to sit — fine spice slides off a thin noodle and pools at the bottom of the bowl. Nutritionally, a wide wholegrain ribbon eats slower than a thin one, and slower eating is most of the reason a bowl of these satisfies where a bowl of refined noodles does not. The dough is rested twice and laminated before cutting, which is what gives the finished ribbon a real chew rather than the soft collapse of a pressed sheet. Nine minutes in the pot, or eight if you plan to finish them in a pan.",
+      "faq": [
+        {
+          "q": "What makes belt noodles different?",
+          "a": "Width. At 18 mm they carry about four times more masala per strand than a round noodle, and the extra thickness gives a genuine chew that thin noodles cannot."
+        },
+        {
+          "q": "How long do belt millet noodles take?",
+          "a": "Nine minutes in rolling water. They are the thickest thing we make, and pulling them early leaves the centre firm."
+        },
+        {
+          "q": "Are belt noodles good for children?",
+          "a": "The wide ribbon is easier for small children to pick up with a fork than a thin strand, and the Ragi variant is our mildest at 1 out of 5. Cut the ribbons once across the bowl for under-fives."
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "slug": "multi-millet-instant-noodles",
+      "name": "Multi Millet Instant Noodles",
+      "collection": "instant",
+      "millet": "multi",
+      "milletPercent": 100,
+      "glutenFree": true,
+      "veg": true,
+      "kidFriendly": false,
+      "shape": "Wavy strand",
+      "cookMinutes": 4,
+      "spice": 2,
+      "badge": "Bestseller",
+      "rating": 4.7,
+      "reviewCount": 2140,
+      "masala": "Classic Masala — roasted coriander, cumin, Byadgi chilli, amchur",
+      "tagline": "Five millets in one strand, air-dried, with a classic masala sachet. Four minutes.",
+      "description": "Foxtail, finger, little, barnyard and kodo millet, milled together and extruded into a single strand — the widest nutrient spread we can get into one noodle. Nothing else is in the flour: no maida, no rice flour filler, no wheat gluten. The cake is air-dried rather than fried in palm oil, which holds fat to 3.4 grams a serving against the 15 or more you would get from a conventional fried cake, and keeps the broth clear instead of cloudy. Fibre lands at 7.1 grams a pack, which is more than three times a standard refined instant noodle. The masala is a dry roast of coriander, cumin and Byadgi chilli with amchur for lift, ground coarse enough that you can see the flecks.",
+      "healthBenefits": [
+        "7.1 g dietary fibre per pack — over 3× a refined instant noodle",
+        "3.4 g fat, because the cake is air-dried rather than palm-oil fried",
+        "9.6 g plant protein from the millet itself, not added isolate",
+        "Naturally gluten free — 100% millet, no wheat binder"
+      ],
+      "highlights": [
+        "100% millet, zero maida",
+        "Air-dried, never fried",
+        "No added MSG",
+        "Gluten free",
+        "Ready in 4 minutes"
+      ],
+      "ingredients": "Millet flour blend 100% (foxtail, finger, little, barnyard, kodo), salt, acidity regulators (INS 501(i), INS 500(i)), guar gum (INS 412). Masala sachet: coriander, cumin, red chilli, amchur, roasted onion powder, tomato powder, salt, sugar, turmeric, black pepper, asafoetida.",
+      "allergens": "No gluten-containing cereal. Produced on a dedicated millet line. Facility also handles milk and soy.",
+      "nutrition": {
+        "serving": "70 g (1 pack)",
+        "energy": "268 kcal",
+        "protein": "9.6 g",
+        "carbs": "46.8 g",
+        "sugar": "1.9 g",
+        "fat": "3.4 g",
+        "fibre": "7.1 g",
+        "calcium": "96 mg",
+        "iron": "3.1 mg",
+        "sodium": "610 mg"
+      },
+      "cooking": [
+        "Bring 320 ml water to a rolling boil.",
+        "Drop the cake in whole and cook 4 minutes, stirring twice.",
+        "Take it off the heat, stir in the masala sachet, rest 30 seconds.",
+        "Wholegrain keeps absorbing — add a splash of hot water if it tightens."
+      ],
+      "shelfLife": "9 months",
+      "keywords": [
+        "millet noodles",
+        "multi millet noodles",
+        "instant millet noodles",
+        "healthy instant noodles",
+        "millet noodles online"
+      ],
+      "art": {
+        "pack": [
+          "#F26A1B",
+          "#A8300B"
+        ],
+        "accent": "#F5E63C",
+        "noodle": "#F5E3B8"
+      },
+      "variants": [
+        {
+          "sku": "ET-IMN-MU-01",
+          "label": "Single pack",
+          "weight": "70 g",
+          "price": 45,
+          "mrp": 55,
+          "stock": true
+        },
+        {
+          "sku": "ET-IMN-MU-04",
+          "label": "Pack of 4",
+          "weight": "280 g",
+          "price": 165,
+          "mrp": 220,
+          "stock": true,
+          "default": true
+        },
+        {
+          "sku": "ET-IMN-MU-12",
+          "label": "Family pack of 12",
+          "weight": "840 g",
+          "price": 469,
+          "mrp": 660,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "slug": "foxtail-millet-instant-noodles",
+      "name": "Foxtail Millet Instant Noodles",
+      "collection": "instant",
+      "millet": "foxtail",
+      "milletPercent": 100,
+      "glutenFree": true,
+      "veg": true,
+      "kidFriendly": false,
+      "shape": "Wavy strand",
+      "cookMinutes": 4,
+      "spice": 2,
+      "badge": "Highest protein",
+      "rating": 4.6,
+      "reviewCount": 1387,
+      "masala": "Classic Masala — roasted coriander, cumin, Byadgi chilli, amchur",
+      "tagline": "The highest-protein millet we mill, at 11.2 g a pack. Slow carbohydrate, four minutes.",
+      "description": "Foxtail is the protein leader among the small millets, and a single-millet strand lets that show on the panel rather than being averaged away in a blend: 11.2 grams of protein per 70 gram pack, against roughly 7 for a standard refined instant noodle. It also sits low on the glycaemic index relative to refined wheat, meaning the carbohydrate releases more gradually — which is the practical difference between a bowl that holds you to lunch and one that does not. The strand is a touch firmer than our multi-millet cake and holds its bite noticeably longer in the bowl. Classic masala sachet, same dry roast we use across the instant range.",
+      "healthBenefits": [
+        "11.2 g plant protein per pack — the highest in our range",
+        "Lower glycaemic index than refined wheat noodles",
+        "6.4 g dietary fibre per pack",
+        "Naturally gluten free — 100% foxtail millet"
+      ],
+      "highlights": [
+        "100% foxtail millet",
+        "11.2 g protein per pack",
+        "Air-dried, never fried",
+        "Gluten free",
+        "Ready in 4 minutes"
+      ],
+      "ingredients": "Foxtail millet flour 100%, salt, acidity regulators (INS 501(i), INS 500(i)), guar gum (INS 412). Masala sachet: coriander, cumin, red chilli, amchur, roasted onion powder, tomato powder, salt, sugar, turmeric, black pepper, asafoetida.",
+      "allergens": "No gluten-containing cereal. Produced on a dedicated millet line. Facility also handles milk and soy.",
+      "nutrition": {
+        "serving": "70 g (1 pack)",
+        "energy": "271 kcal",
+        "protein": "11.2 g",
+        "carbs": "44.9 g",
+        "sugar": "1.6 g",
+        "fat": "3.6 g",
+        "fibre": "6.4 g",
+        "calcium": "44 mg",
+        "iron": "2.6 mg",
+        "sodium": "605 mg"
+      },
+      "cooking": [
+        "Boil 320 ml water.",
+        "Cook the cake 4 minutes, stirring twice.",
+        "Stir in the masala off the heat.",
+        "Firmer than our blend — give it the full four minutes."
+      ],
+      "shelfLife": "9 months",
+      "keywords": [
+        "foxtail millet noodles",
+        "thinai noodles",
+        "high protein millet noodles",
+        "low gi noodles"
+      ],
+      "art": {
+        "pack": [
+          "#E39A12",
+          "#8A5206"
+        ],
+        "accent": "#F5E63C",
+        "noodle": "#F7E9C2"
+      },
+      "variants": [
+        {
+          "sku": "ET-IMN-FX-01",
+          "label": "Single pack",
+          "weight": "70 g",
+          "price": 49,
+          "mrp": 60,
+          "stock": true
+        },
+        {
+          "sku": "ET-IMN-FX-04",
+          "label": "Pack of 4",
+          "weight": "280 g",
+          "price": 179,
+          "mrp": 240,
+          "stock": true,
+          "default": true
+        },
+        {
+          "sku": "ET-IMN-FX-12",
+          "label": "Family pack of 12",
+          "weight": "840 g",
+          "price": 509,
+          "mrp": 720,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "slug": "ragi-finger-millet-instant-noodles",
+      "name": "Ragi Instant Noodles — Mild",
+      "collection": "instant",
+      "millet": "finger",
+      "milletPercent": 100,
+      "glutenFree": true,
+      "veg": true,
+      "kidFriendly": true,
+      "shape": "Wavy strand",
+      "cookMinutes": 4,
+      "spice": 1,
+      "badge": "Kids' pick",
+      "rating": 4.8,
+      "reviewCount": 2967,
+      "masala": "Mild Masala — turmeric, coriander, a trace of pepper, no chilli heat",
+      "tagline": "342 mg calcium a pack and a masala mild enough for a five-year-old.",
+      "description": "Finger millet carries roughly ten times the calcium of wheat flour, and at 342 milligrams a pack this is the single most calcium-dense thing we make — which is most of the reason parents buy it. The masala is deliberately built without chilli heat: turmeric, coriander and a trace of black pepper, seasoned enough to taste like something rather than like a compromise. Heat sits at 1 out of 5. The strand is darker and softer than our other millets, closer to what a child already accepts, and it does not turn to paste if a bowl sits on the table for ten minutes while somebody negotiates. This is the pack we would hand a first-time millet eater.",
+      "healthBenefits": [
+        "342 mg calcium per pack — roughly 10× the calcium of wheat flour",
+        "Mild masala with no chilli heat, built for children",
+        "5.9 g dietary fibre per pack",
+        "Naturally gluten free — 100% finger millet"
+      ],
+      "highlights": [
+        "Highest calcium in our range",
+        "Mild — 1/5 heat",
+        "Kid-tested strand",
+        "Gluten free",
+        "Ready in 4 minutes"
+      ],
+      "ingredients": "Finger millet (ragi) flour 100%, salt, acidity regulators (INS 501(i), INS 500(i)), guar gum (INS 412). Masala sachet: turmeric, coriander, roasted onion powder, tomato powder, salt, sugar, black pepper, asafoetida.",
+      "allergens": "No gluten-containing cereal. Produced on a dedicated millet line. Facility also handles milk and soy.",
+      "nutrition": {
+        "serving": "70 g (1 pack)",
+        "energy": "259 kcal",
+        "protein": "8.4 g",
+        "carbs": "48.2 g",
+        "sugar": "1.4 g",
+        "fat": "2.9 g",
+        "fibre": "5.9 g",
+        "calcium": "342 mg",
+        "iron": "3.8 mg",
+        "sodium": "540 mg"
+      },
+      "cooking": [
+        "Boil 320 ml water.",
+        "Cook the cake 4 minutes.",
+        "Stir in the mild masala off the heat.",
+        "For toddlers, cut the cooked strands twice across the bowl."
+      ],
+      "shelfLife": "9 months",
+      "keywords": [
+        "ragi noodles",
+        "finger millet noodles",
+        "noodles for kids",
+        "calcium rich noodles",
+        "mild noodles for children"
+      ],
+      "art": {
+        "pack": [
+          "#8C5A3C",
+          "#3A1E10"
+        ],
+        "accent": "#F5E63C",
+        "noodle": "#C99A72"
+      },
+      "variants": [
+        {
+          "sku": "ET-IMN-RG-01",
+          "label": "Single pack",
+          "weight": "70 g",
+          "price": 45,
+          "mrp": 55,
+          "stock": true
+        },
+        {
+          "sku": "ET-IMN-RG-04",
+          "label": "Pack of 4",
+          "weight": "280 g",
+          "price": 165,
+          "mrp": 220,
+          "stock": true,
+          "default": true
+        },
+        {
+          "sku": "ET-IMN-RG-12",
+          "label": "Family pack of 12",
+          "weight": "840 g",
+          "price": 469,
+          "mrp": 660,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "slug": "junior-millet-noodles-no-chilli",
+      "name": "Junior Millet Noodles — No Chilli",
+      "collection": "instant",
+      "millet": "multi",
+      "milletPercent": 100,
+      "glutenFree": true,
+      "veg": true,
+      "kidFriendly": true,
+      "shape": "Short wavy strand",
+      "cookMinutes": 4,
+      "spice": 0,
+      "badge": "Ages 2+",
+      "rating": 4.9,
+      "reviewCount": 1822,
+      "masala": "Junior Masala — tomato, mild herbs, zero chilli, 40% less salt",
+      "tagline": "Zero chilli, 40% less salt, strands pre-cut short for small forks.",
+      "description": "Built specifically for the two-to-seven bracket, and different from a mild adult pack in three concrete ways. There is no chilli in the sachet at all — the flavour is tomato, a little roasted onion and mild herbs. Salt is cut by 40 percent against our standard instant masala, landing at 340 milligrams a pack, because a child's daily sodium allowance is a fraction of an adult's. And the strand is extruded short, roughly four centimetres, so it can be picked up with a small fork or spoon instead of being wrestled with. The flour is the same five-millet blend as our bestseller, so the nutrition does not drop for being a children's product.",
+      "healthBenefits": [
+        "Zero chilli — no heat at all in the sachet",
+        "340 mg sodium per pack, 40% below our standard masala",
+        "Short-cut strands sized for small forks and spoons",
+        "6.8 g fibre and 9.2 g protein from five millets"
+      ],
+      "highlights": [
+        "No chilli whatsoever",
+        "40% less salt",
+        "Short strands for small hands",
+        "Gluten free",
+        "Ready in 4 minutes"
+      ],
+      "ingredients": "Millet flour blend 100% (foxtail, finger, little, barnyard, kodo), salt, acidity regulators (INS 501(i), INS 500(i)), guar gum (INS 412). Masala sachet: tomato powder, roasted onion powder, turmeric, mild herbs (oregano, basil), salt, sugar, asafoetida.",
+      "allergens": "No gluten-containing cereal. Produced on a dedicated millet line. Facility also handles milk and soy.",
+      "nutrition": {
+        "serving": "70 g (1 pack)",
+        "energy": "264 kcal",
+        "protein": "9.2 g",
+        "carbs": "47.1 g",
+        "sugar": "2.2 g",
+        "fat": "3.3 g",
+        "fibre": "6.8 g",
+        "calcium": "104 mg",
+        "iron": "3.0 mg",
+        "sodium": "340 mg"
+      },
+      "cooking": [
+        "Boil 320 ml water.",
+        "Cook 4 minutes, stirring twice.",
+        "Stir in the junior masala off the heat.",
+        "Serve just warm — check the temperature before it goes to the table."
+      ],
+      "shelfLife": "9 months",
+      "keywords": [
+        "noodles for kids",
+        "no chilli noodles",
+        "millet noodles for children",
+        "low salt noodles kids",
+        "healthy noodles for toddlers"
+      ],
+      "art": {
+        "pack": [
+          "#F2A81C",
+          "#B85E08"
+        ],
+        "accent": "#F5E63C",
+        "noodle": "#F7E4B4"
+      },
+      "variants": [
+        {
+          "sku": "ET-IMN-JR-01",
+          "label": "Single pack",
+          "weight": "70 g",
+          "price": 45,
+          "mrp": 55,
+          "stock": true
+        },
+        {
+          "sku": "ET-IMN-JR-04",
+          "label": "Pack of 4",
+          "weight": "280 g",
+          "price": 165,
+          "mrp": 220,
+          "stock": true,
+          "default": true
+        },
+        {
+          "sku": "ET-IMN-JR-12",
+          "label": "Family pack of 12",
+          "weight": "840 g",
+          "price": 469,
+          "mrp": 660,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "slug": "barnyard-millet-instant-noodles",
+      "name": "Barnyard Millet Instant Noodles",
+      "collection": "instant",
+      "millet": "barnyard",
+      "milletPercent": 100,
+      "glutenFree": true,
+      "veg": true,
+      "kidFriendly": false,
+      "shape": "Wavy strand",
+      "cookMinutes": 4,
+      "spice": 3,
+      "badge": "Highest fibre",
+      "rating": 4.5,
+      "reviewCount": 894,
+      "masala": "Pepper Masala — black pepper forward, curry leaf, moderate chilli",
+      "tagline": "8.9 g fibre and the lowest calorie count on this page, at 241 kcal.",
+      "description": "Barnyard millet is the lightest grain we work with — 241 kilocalories a pack against 268 for our multi-millet blend — and simultaneously the highest in fibre at 8.9 grams, which is an unusual pair of properties to find in the same grain. That fibre load is why the pack eats heavier than its calorie count suggests. The strand is fine and slightly brittle out of the pack, which is normal for a grain this low in binding starch, and firms up properly once cooked. The masala leans on black pepper and curry leaf rather than chilli alone, sitting at a moderate 3 out of 5.",
+      "healthBenefits": [
+        "8.9 g dietary fibre per pack — the highest we make",
+        "241 kcal per pack, the lowest in the range",
+        "Slow-releasing carbohydrate from wholegrain barnyard millet",
+        "Naturally gluten free — 100% barnyard millet"
+      ],
+      "highlights": [
+        "Highest fibre in our range",
+        "Lowest calorie pack",
+        "Air-dried, never fried",
+        "Gluten free",
+        "Ready in 4 minutes"
+      ],
+      "ingredients": "Barnyard millet flour 100%, salt, acidity regulators (INS 501(i), INS 500(i)), guar gum (INS 412). Masala sachet: black pepper, curry leaf, red chilli, coriander, roasted onion powder, salt, sugar, turmeric, asafoetida.",
+      "allergens": "No gluten-containing cereal. Produced on a dedicated millet line. Facility also handles milk and soy.",
+      "nutrition": {
+        "serving": "70 g (1 pack)",
+        "energy": "241 kcal",
+        "protein": "8.1 g",
+        "carbs": "42.4 g",
+        "sugar": "1.3 g",
+        "fat": "3.1 g",
+        "fibre": "8.9 g",
+        "calcium": "72 mg",
+        "iron": "4.2 mg",
+        "sodium": "620 mg"
+      },
+      "cooking": [
+        "Boil 320 ml water.",
+        "Cook 4 minutes — the strand is fine and cooks evenly.",
+        "Stir in the masala off the heat.",
+        "A squeeze of lime lifts the pepper."
+      ],
+      "shelfLife": "9 months",
+      "keywords": [
+        "barnyard millet noodles",
+        "kuthiraivali noodles",
+        "high fibre noodles",
+        "low calorie noodles"
+      ],
+      "art": {
+        "pack": [
+          "#7A8A2E",
+          "#2E3A0F"
+        ],
+        "accent": "#F5E63C",
+        "noodle": "#E8DDAE"
+      },
+      "variants": [
+        {
+          "sku": "ET-IMN-BY-01",
+          "label": "Single pack",
+          "weight": "70 g",
+          "price": 49,
+          "mrp": 60,
+          "stock": true
+        },
+        {
+          "sku": "ET-IMN-BY-04",
+          "label": "Pack of 4",
+          "weight": "280 g",
+          "price": 179,
+          "mrp": 240,
+          "stock": true,
+          "default": true
+        },
+        {
+          "sku": "ET-IMN-BY-12",
+          "label": "Family pack of 12",
+          "weight": "840 g",
+          "price": 509,
+          "mrp": 720,
+          "stock": false
+        }
+      ]
+    },
+    {
+      "slug": "multi-millet-hakka-noodles",
+      "name": "Multi Millet Hakka Noodles",
+      "collection": "hakka",
+      "millet": "multi",
+      "milletPercent": 72,
+      "glutenFree": false,
+      "veg": true,
+      "kidFriendly": false,
+      "shape": "Thin round strand",
+      "cookMinutes": 8,
+      "spice": 2,
+      "badge": "Bestseller",
+      "rating": 4.7,
+      "reviewCount": 2438,
+      "masala": "Hakka Masala — soy solids, white pepper, celery, garlic",
+      "tagline": "72% five-millet blend, steam-set so it never clumps. Serves two.",
+      "description": "Getting a thin Hakka strand out of wholegrain millet needs something to hold it together under a hot toss, and we use 28 percent whole wheat to do it rather than pretending otherwise — this pack contains gluten and says so on the front. What you get for that compromise is a strand that behaves like a real Hakka noodle: steam-set before drying so it separates the moment it hits water, and springy enough to survive two minutes in a wok without breaking. Fibre still lands at 6.8 grams a serving, roughly triple a refined Hakka noodle. The masala is a wok blend of soy solids, white pepper, celery and garlic, meant to be bloomed in oil.",
+      "healthBenefits": [
+        "72% wholegrain millet against 0% in a standard maida Hakka noodle",
+        "6.8 g dietary fibre per serving",
+        "11.4 g plant protein per serving",
+        "No palm oil and no added MSG"
+      ],
+      "highlights": [
+        "72% millet, no maida",
+        "Steam-set, non-clumping",
+        "Serves 2",
+        "No added MSG",
+        "Ready in 8 minutes"
+      ],
+      "ingredients": "Millet flour blend 72% (foxtail, finger, little, barnyard, kodo), whole wheat flour 26%, salt, edible vegetable oil (rice bran), acidity regulator (INS 501(i)). Masala sachet: soy sauce solids, garlic, white pepper, celery, onion, salt, sugar, red chilli, cornstarch, vinegar powder.",
+      "allergens": "Contains wheat (gluten) and soy. Facility also handles milk.",
+      "nutrition": {
+        "serving": "90 g (half pack)",
+        "energy": "312 kcal",
+        "protein": "11.4 g",
+        "carbs": "58.6 g",
+        "sugar": "1.5 g",
+        "fat": "2.6 g",
+        "fibre": "6.8 g",
+        "calcium": "88 mg",
+        "iron": "3.4 mg",
+        "sodium": "560 mg"
+      },
+      "cooking": [
+        "Boil in 1.5 L salted water for 6 minutes.",
+        "Drain and rinse under cold running water for 10 seconds. Do not skip this.",
+        "Heat oil in a wide pan, add vegetables on high heat for 2 minutes.",
+        "Add noodles and the masala sachet, toss 90 seconds, serve hot."
+      ],
+      "shelfLife": "12 months",
+      "keywords": [
+        "millet hakka noodles",
+        "multi millet hakka",
+        "healthy hakka noodles",
+        "millet noodles with masala"
+      ],
+      "art": {
+        "pack": [
+          "#E8541F",
+          "#8A2E08"
+        ],
+        "accent": "#F5E63C",
+        "noodle": "#F5E3B8"
+      },
+      "variants": [
+        {
+          "sku": "ET-HMN-MU-01",
+          "label": "Single pack",
+          "weight": "180 g",
+          "price": 85,
+          "mrp": 105,
+          "stock": true
+        },
+        {
+          "sku": "ET-HMN-MU-03",
+          "label": "Pack of 3",
+          "weight": "540 g",
+          "price": 240,
+          "mrp": 315,
+          "stock": true,
+          "default": true
+        },
+        {
+          "sku": "ET-HMN-MU-06",
+          "label": "Family pack of 6",
+          "weight": "1.08 kg",
+          "price": 455,
+          "mrp": 630,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "slug": "foxtail-millet-hakka-noodles",
+      "name": "Foxtail Millet Hakka Noodles",
+      "collection": "hakka",
+      "millet": "foxtail",
+      "milletPercent": 100,
+      "glutenFree": true,
+      "veg": true,
+      "kidFriendly": false,
+      "shape": "Thin round strand",
+      "cookMinutes": 8,
+      "spice": 3,
+      "badge": "Gluten free",
+      "rating": 4.6,
+      "reviewCount": 1105,
+      "masala": "Hakka Masala — soy-free tamari solids, white pepper, garlic",
+      "tagline": "100% foxtail millet and no wheat binder — the gluten-free Hakka strand.",
+      "description": "Making a gluten-free Hakka noodle that does not disintegrate in a wok took us longer than anything else in this catalogue. There is no wheat here at all; the strand holds together on hydrothermally treated foxtail starch and a small amount of guar gum, and it is marginally thicker than our multi-millet Hakka to compensate for the missing gluten network. Treat it gently — toss it rather than stir-frying it aggressively, and it will hold. Protein is the highest in the Hakka line at 13.1 grams a serving. The masala uses tamari-style solids rather than standard soy sauce, keeping the whole pack free of gluten-containing ingredients.",
+      "healthBenefits": [
+        "100% foxtail millet with no wheat binder",
+        "13.1 g plant protein per serving — highest in the Hakka line",
+        "6.1 g dietary fibre per serving",
+        "Gluten free including the masala sachet"
+      ],
+      "highlights": [
+        "100% millet, gluten free",
+        "Highest protein Hakka",
+        "Steam-set strands",
+        "Serves 2",
+        "Ready in 8 minutes"
+      ],
+      "ingredients": "Foxtail millet flour 100%, salt, edible vegetable oil (rice bran), guar gum (INS 412), acidity regulator (INS 501(i)). Masala sachet: tamari solids (gluten free), garlic, white pepper, celery, onion, salt, sugar, red chilli, cornstarch, vinegar powder.",
+      "allergens": "No gluten-containing cereal. Contains soy. Produced on a dedicated millet line; facility also handles wheat and milk.",
+      "nutrition": {
+        "serving": "90 g (half pack)",
+        "energy": "318 kcal",
+        "protein": "13.1 g",
+        "carbs": "55.2 g",
+        "sugar": "1.4 g",
+        "fat": "3.2 g",
+        "fibre": "6.1 g",
+        "calcium": "51 mg",
+        "iron": "2.9 mg",
+        "sodium": "570 mg"
+      },
+      "cooking": [
+        "Boil 6 minutes in salted water — set a timer, it is less forgiving than wheat.",
+        "Drain and rinse cold for 10 seconds.",
+        "Bloom the masala in 2 tbsp hot oil, then add vegetables.",
+        "Fold the noodles through gently rather than tossing hard."
+      ],
+      "shelfLife": "12 months",
+      "keywords": [
+        "gluten free hakka noodles",
+        "foxtail millet hakka noodles",
+        "gluten free millet noodles",
+        "thinai noodles"
+      ],
+      "art": {
+        "pack": [
+          "#D9821A",
+          "#6B3C05"
+        ],
+        "accent": "#F5E63C",
+        "noodle": "#F7E9C2"
+      },
+      "variants": [
+        {
+          "sku": "ET-HMN-FX-01",
+          "label": "Single pack",
+          "weight": "180 g",
+          "price": 95,
+          "mrp": 120,
+          "stock": true
+        },
+        {
+          "sku": "ET-HMN-FX-03",
+          "label": "Pack of 3",
+          "weight": "540 g",
+          "price": 269,
+          "mrp": 360,
+          "stock": true,
+          "default": true
+        },
+        {
+          "sku": "ET-HMN-FX-06",
+          "label": "Family pack of 6",
+          "weight": "1.08 kg",
+          "price": 509,
+          "mrp": 720,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "slug": "ragi-finger-millet-hakka-noodles",
+      "name": "Ragi Hakka Noodles",
+      "collection": "hakka",
+      "millet": "finger",
+      "milletPercent": 70,
+      "glutenFree": false,
+      "veg": true,
+      "kidFriendly": false,
+      "shape": "Thin round strand",
+      "cookMinutes": 8,
+      "spice": 2,
+      "badge": null,
+      "rating": 4.5,
+      "reviewCount": 843,
+      "masala": "Hakka Masala — soy solids, white pepper, celery, garlic",
+      "tagline": "Dark ragi strands carrying 268 mg calcium a serving into a wok dish.",
+      "description": "A deep brown, distinctly nutty Hakka strand at 70 percent finger millet with whole wheat as the binder. Ragi is the most assertive-tasting grain we work with, so this pack suits people who already like wholegrain rather than anyone trying to sneak it past a sceptic — the Multi Millet Hakka is the gentler entry point. What it delivers is 268 milligrams of calcium in a serving of noodles, which is not a sentence you can write about anything made from maida. Cooks in six minutes, holds well, and takes strongly flavoured vegetables better than delicate ones.",
+      "healthBenefits": [
+        "268 mg calcium per serving from finger millet",
+        "70% wholegrain millet content",
+        "7.4 g dietary fibre per serving",
+        "No palm oil and no added MSG"
+      ],
+      "highlights": [
+        "70% finger millet",
+        "High calcium",
+        "Steam-set strands",
+        "Serves 2",
+        "Ready in 8 minutes"
+      ],
+      "ingredients": "Finger millet (ragi) flour 70%, whole wheat flour 28%, salt, edible vegetable oil (rice bran), acidity regulator (INS 501(i)). Masala sachet: soy sauce solids, garlic, white pepper, celery, onion, salt, sugar, red chilli, cornstarch, vinegar powder.",
+      "allergens": "Contains wheat (gluten) and soy. Facility also handles milk.",
+      "nutrition": {
+        "serving": "90 g (half pack)",
+        "energy": "306 kcal",
+        "protein": "10.6 g",
+        "carbs": "59.1 g",
+        "sugar": "1.3 g",
+        "fat": "2.4 g",
+        "fibre": "7.4 g",
+        "calcium": "268 mg",
+        "iron": "3.9 mg",
+        "sodium": "555 mg"
+      },
+      "cooking": [
+        "Boil 6 minutes in salted water.",
+        "Drain and rinse cold for 10 seconds.",
+        "Bloom the masala in hot oil, add robust vegetables — capsicum, cabbage, beans.",
+        "Toss 90 seconds on high heat."
+      ],
+      "shelfLife": "12 months",
+      "keywords": [
+        "ragi hakka noodles",
+        "finger millet hakka noodles",
+        "calcium rich noodles",
+        "ragi noodles online"
+      ],
+      "art": {
+        "pack": [
+          "#8C5A3C",
+          "#33190C"
+        ],
+        "accent": "#F5E63C",
+        "noodle": "#C99A72"
+      },
+      "variants": [
+        {
+          "sku": "ET-HMN-RG-01",
+          "label": "Single pack",
+          "weight": "180 g",
+          "price": 85,
+          "mrp": 105,
+          "stock": true
+        },
+        {
+          "sku": "ET-HMN-RG-03",
+          "label": "Pack of 3",
+          "weight": "540 g",
+          "price": 240,
+          "mrp": 315,
+          "stock": true,
+          "default": true
+        },
+        {
+          "sku": "ET-HMN-RG-06",
+          "label": "Family pack of 6",
+          "weight": "1.08 kg",
+          "price": 455,
+          "mrp": 630,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "slug": "kodo-millet-hakka-noodles",
+      "name": "Kodo Millet Hakka Noodles — Schezwan",
+      "collection": "hakka",
+      "millet": "kodo",
+      "milletPercent": 100,
+      "glutenFree": true,
+      "veg": true,
+      "kidFriendly": false,
+      "shape": "Thin round strand",
+      "cookMinutes": 8,
+      "spice": 4,
+      "badge": "Extra hot",
+      "rating": 4.6,
+      "reviewCount": 967,
+      "masala": "Schezwan Masala — burnt garlic, dried red chilli, Sichuan pepper",
+      "tagline": "A firm, nutty gluten-free strand under a proper burnt-garlic Schezwan sachet.",
+      "description": "Kodo makes the firmest strand of any millet we mill, which is exactly what a Schezwan toss needs — this is the one Hakka noodle in the range you can stir-fry hard without babying it, despite having no wheat in it at all. Fibre is high at 7.9 grams a serving. The masala is our full-strength Schezwan build: dried red chilli, burnt garlic at 11 percent, fermented soy and enough Sichuan pepper to give the back of the tongue something to do. It sits at 4 out of 5 and the sachet is over-portioned deliberately, so you can use half and keep the rest sealed.",
+      "healthBenefits": [
+        "100% kodo millet with no wheat binder",
+        "7.9 g dietary fibre per serving",
+        "Gluten free, including the masala sachet",
+        "No palm oil and no added MSG"
+      ],
+      "highlights": [
+        "100% millet, gluten free",
+        "Firmest millet strand",
+        "Heat 4/5, splittable sachet",
+        "Serves 2",
+        "Ready in 8 minutes"
+      ],
+      "ingredients": "Kodo millet flour 100%, salt, edible vegetable oil (rice bran), guar gum (INS 412), acidity regulator (INS 501(i)). Masala sachet: dried red chilli, burnt garlic (11%), fermented soy solids, Sichuan pepper, onion, salt, sugar, vinegar powder, cornstarch.",
+      "allergens": "No gluten-containing cereal. Contains soy. Produced on a dedicated millet line; facility also handles wheat and milk.",
+      "nutrition": {
+        "serving": "90 g (half pack)",
+        "energy": "309 kcal",
+        "protein": "10.2 g",
+        "carbs": "56.8 g",
+        "sugar": "1.8 g",
+        "fat": "3.0 g",
+        "fibre": "7.9 g",
+        "calcium": "64 mg",
+        "iron": "3.3 mg",
+        "sodium": "640 mg"
+      },
+      "cooking": [
+        "Boil 6 minutes, drain, rinse cold.",
+        "Bloom the sachet in 2 tbsp hot oil for 20 seconds — this is where the flavour is made.",
+        "Add vegetables, then noodles, toss hard on high heat for 90 seconds.",
+        "Finish with spring onion."
+      ],
+      "shelfLife": "12 months",
+      "keywords": [
+        "kodo millet noodles",
+        "varagu noodles",
+        "schezwan millet noodles",
+        "gluten free schezwan noodles"
+      ],
+      "art": {
+        "pack": [
+          "#C42020",
+          "#4A0808"
+        ],
+        "accent": "#F5E63C",
+        "noodle": "#EDD9A8"
+      },
+      "variants": [
+        {
+          "sku": "ET-HMN-KD-01",
+          "label": "Single pack",
+          "weight": "180 g",
+          "price": 95,
+          "mrp": 120,
+          "stock": true
+        },
+        {
+          "sku": "ET-HMN-KD-03",
+          "label": "Pack of 3",
+          "weight": "540 g",
+          "price": 269,
+          "mrp": 360,
+          "stock": true,
+          "default": true
+        },
+        {
+          "sku": "ET-HMN-KD-06",
+          "label": "Family pack of 6",
+          "weight": "1.08 kg",
+          "price": 509,
+          "mrp": 720,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "slug": "multi-millet-belt-noodles",
+      "name": "Multi Millet Belt Noodles",
+      "collection": "belt",
+      "millet": "multi",
+      "milletPercent": 70,
+      "glutenFree": false,
+      "veg": true,
+      "kidFriendly": false,
+      "shape": "18 mm flat ribbon",
+      "cookMinutes": 9,
+      "spice": 2,
+      "badge": "New shape",
+      "rating": 4.7,
+      "reviewCount": 1216,
+      "masala": "Classic Masala — coarse-ground coriander, chilli, garlic, amchur",
+      "tagline": "18 mm wholegrain ribbons with a coarse masala that actually clings.",
+      "description": "Eighteen millimetres across, just under two millimetres thick, at 70 percent five-millet blend with whole wheat and semolina doing the binding. The width is the point: a wide ribbon carries roughly four times more masala per strand than a round noodle, and it eats slower, which is most of the reason a bowl of these lands differently from a bowl of thin refined noodles. The dough is rested twice and laminated before cutting, so the chew is real rather than the soft collapse of a pressed sheet. The masala is ground deliberately coarse — fine powder slides off a wide ribbon, coarse grit sticks to it.",
+      "healthBenefits": [
+        "70% wholegrain millet, no maida",
+        "8.2 g dietary fibre per serving",
+        "Wide ribbon eats slower than a thin refined strand",
+        "No palm oil and no added MSG"
+      ],
+      "highlights": [
+        "18 mm wide ribbon",
+        "70% millet blend",
+        "Coarse-ground masala",
+        "Serves 2",
+        "Ready in 9 minutes"
+      ],
+      "ingredients": "Millet flour blend 70% (foxtail, finger, little, barnyard, kodo), whole wheat flour 22%, semolina 6%, salt, edible vegetable oil (rice bran), acidity regulator (INS 501(i)). Masala sachet: coriander, red chilli, cumin, garlic, onion, amchur, salt, sugar, turmeric, black pepper, asafoetida.",
+      "allergens": "Contains wheat (gluten). Facility also handles milk and soy.",
+      "nutrition": {
+        "serving": "90 g (half pack)",
+        "energy": "316 kcal",
+        "protein": "11.8 g",
+        "carbs": "58.2 g",
+        "sugar": "1.2 g",
+        "fat": "2.3 g",
+        "fibre": "8.2 g",
+        "calcium": "92 mg",
+        "iron": "3.6 mg",
+        "sodium": "540 mg"
+      },
+      "cooking": [
+        "Boil in 2 L salted water for 9 minutes — they need room to move.",
+        "Drain, reserving half a cup of the cooking water.",
+        "Toss in a pan with oil, the masala sachet and a splash of that water.",
+        "The starch in the water is what turns the masala into a sauce."
+      ],
+      "shelfLife": "12 months",
+      "keywords": [
+        "belt noodles",
+        "millet belt noodles",
+        "wide flat millet noodles",
+        "ribbon noodles with masala"
+      ],
+      "art": {
+        "pack": [
+          "#E8701F",
+          "#8A3A08"
+        ],
+        "accent": "#F5E63C",
+        "noodle": "#F5E3B8"
+      },
+      "variants": [
+        {
+          "sku": "ET-BMN-MU-01",
+          "label": "Single pack",
+          "weight": "180 g",
+          "price": 89,
+          "mrp": 110,
+          "stock": true
+        },
+        {
+          "sku": "ET-BMN-MU-03",
+          "label": "Pack of 3",
+          "weight": "540 g",
+          "price": 252,
+          "mrp": 330,
+          "stock": true,
+          "default": true
+        },
+        {
+          "sku": "ET-BMN-MU-06",
+          "label": "Family pack of 6",
+          "weight": "1.08 kg",
+          "price": 479,
+          "mrp": 660,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "slug": "ragi-finger-millet-belt-noodles",
+      "name": "Ragi Belt Noodles — Mild",
+      "collection": "belt",
+      "millet": "finger",
+      "milletPercent": 70,
+      "glutenFree": false,
+      "veg": true,
+      "kidFriendly": true,
+      "shape": "18 mm flat ribbon",
+      "cookMinutes": 9,
+      "spice": 1,
+      "badge": "Kids' pick",
+      "rating": 4.8,
+      "reviewCount": 1543,
+      "masala": "Mild Masala — turmeric, coriander, a trace of pepper, no chilli heat",
+      "tagline": "Wide ribbons a four-year-old can actually manage, at 1 out of 5 heat.",
+      "description": "The width is what makes this the belt noodle we point parents at. A wide flat ribbon is far easier for a small child to catch with a fork than a thin strand that slips off, and cutting the cooked ribbons once across the bowl gives you neat, spoon-sized pieces. Heat is 1 out of 5 with a masala built on turmeric and coriander rather than chilli. Underneath, it is a serious wholegrain noodle: 70 percent finger millet, 254 milligrams of calcium and 8.6 grams of fibre a serving. It is the pack we sell most of to households with children under eight.",
+      "healthBenefits": [
+        "254 mg calcium per serving from finger millet",
+        "8.6 g dietary fibre per serving",
+        "Mild masala with no chilli heat",
+        "Wide ribbon is easier for small children to manage"
+      ],
+      "highlights": [
+        "Mild — 1/5 heat",
+        "18 mm wide ribbon",
+        "High calcium",
+        "Serves 2",
+        "Ready in 9 minutes"
+      ],
+      "ingredients": "Finger millet (ragi) flour 70%, whole wheat flour 22%, semolina 6%, salt, edible vegetable oil (rice bran), acidity regulator (INS 501(i)). Masala sachet: turmeric, coriander, roasted onion powder, tomato powder, salt, sugar, black pepper, asafoetida.",
+      "allergens": "Contains wheat (gluten). Facility also handles milk and soy.",
+      "nutrition": {
+        "serving": "90 g (half pack)",
+        "energy": "308 kcal",
+        "protein": "11.1 g",
+        "carbs": "58.8 g",
+        "sugar": "1.4 g",
+        "fat": "2.2 g",
+        "fibre": "8.6 g",
+        "calcium": "254 mg",
+        "iron": "4.0 mg",
+        "sodium": "470 mg"
+      },
+      "cooking": [
+        "Boil in 2 L salted water for 9 minutes.",
+        "Drain, keeping half a cup of cooking water.",
+        "Toss with oil, the mild masala and a splash of that water.",
+        "Cut the ribbons once across the bowl for children under five."
+      ],
+      "shelfLife": "12 months",
+      "keywords": [
+        "ragi belt noodles",
+        "noodles for kids",
+        "mild millet noodles",
+        "finger millet belt noodles"
+      ],
+      "art": {
+        "pack": [
+          "#8C6242",
+          "#331C0C"
+        ],
+        "accent": "#F5E63C",
+        "noodle": "#C99A72"
+      },
+      "variants": [
+        {
+          "sku": "ET-BMN-RG-01",
+          "label": "Single pack",
+          "weight": "180 g",
+          "price": 89,
+          "mrp": 110,
+          "stock": true
+        },
+        {
+          "sku": "ET-BMN-RG-03",
+          "label": "Pack of 3",
+          "weight": "540 g",
+          "price": 252,
+          "mrp": 330,
+          "stock": true,
+          "default": true
+        },
+        {
+          "sku": "ET-BMN-RG-06",
+          "label": "Family pack of 6",
+          "weight": "1.08 kg",
+          "price": 479,
+          "mrp": 660,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "slug": "foxtail-millet-belt-noodles",
+      "name": "Foxtail Millet Belt Noodles — Peri Peri",
+      "collection": "belt",
+      "millet": "foxtail",
+      "milletPercent": 70,
+      "glutenFree": false,
+      "veg": true,
+      "kidFriendly": false,
+      "shape": "18 mm flat ribbon",
+      "cookMinutes": 9,
+      "spice": 4,
+      "badge": "Hot",
+      "rating": 4.6,
+      "reviewCount": 782,
+      "masala": "Peri Peri Masala — bird's eye chilli, dried lemon, oregano, smoked paprika",
+      "tagline": "African bird's eye chilli and dried lemon on a high-protein wide ribbon.",
+      "description": "Peri peri belongs on something with surface area, which is exactly what a belt noodle is. The seasoning runs African bird's eye chilli against dried lemon and oregano, with smoked paprika holding the middle — recognisably the flavour you know from grilled chicken, rebuilt to survive being tossed through hot starch. The acid does the real work; without the lemon it would be heat and nothing else, and heat alone gets boring by the third mouthful. Underneath it is a 70 percent foxtail ribbon carrying 13.4 grams of protein a serving, the highest of any belt noodle we make. Sits honestly at 4 out of 5.",
+      "healthBenefits": [
+        "13.4 g plant protein per serving — highest in the belt line",
+        "7.6 g dietary fibre per serving",
+        "70% wholegrain foxtail millet, no maida",
+        "No palm oil and no added MSG"
+      ],
+      "highlights": [
+        "Highest protein belt noodle",
+        "18 mm wide ribbon",
+        "Heat 4/5",
+        "Serves 2",
+        "Ready in 9 minutes"
+      ],
+      "ingredients": "Foxtail millet flour 70%, whole wheat flour 22%, semolina 6%, salt, edible vegetable oil (rice bran), acidity regulator (INS 501(i)). Masala sachet: bird's eye chilli, smoked paprika, dried lemon, oregano, garlic, onion, salt, sugar, black pepper, citric acid.",
+      "allergens": "Contains wheat (gluten). Facility also handles milk and soy.",
+      "nutrition": {
+        "serving": "90 g (half pack)",
+        "energy": "321 kcal",
+        "protein": "13.4 g",
+        "carbs": "56.4 g",
+        "sugar": "1.7 g",
+        "fat": "2.9 g",
+        "fibre": "7.6 g",
+        "calcium": "58 mg",
+        "iron": "3.2 mg",
+        "sodium": "590 mg"
+      },
+      "cooking": [
+        "Boil 9 minutes in plenty of salted water.",
+        "Drain, keeping half a cup of cooking water.",
+        "Toss with oil, the sachet and the reserved water.",
+        "Finish with lemon zest if you have it."
+      ],
+      "shelfLife": "12 months",
+      "keywords": [
+        "peri peri millet noodles",
+        "foxtail millet belt noodles",
+        "spicy millet noodles",
+        "high protein noodles"
+      ],
+      "art": {
+        "pack": [
+          "#D62C1A",
+          "#5C0F06"
+        ],
+        "accent": "#F5E63C",
+        "noodle": "#F7E9C2"
+      },
+      "variants": [
+        {
+          "sku": "ET-BMN-FX-01",
+          "label": "Single pack",
+          "weight": "180 g",
+          "price": 95,
+          "mrp": 120,
+          "stock": true
+        },
+        {
+          "sku": "ET-BMN-FX-03",
+          "label": "Pack of 3",
+          "weight": "540 g",
+          "price": 269,
+          "mrp": 360,
+          "stock": true,
+          "default": true
+        },
+        {
+          "sku": "ET-BMN-FX-06",
+          "label": "Family pack of 6",
+          "weight": "1.08 kg",
+          "price": 509,
+          "mrp": 720,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "slug": "bajra-pearl-millet-belt-noodles",
+      "name": "Bajra Belt Noodles",
+      "collection": "belt",
+      "millet": "pearl",
+      "milletPercent": 100,
+      "glutenFree": true,
+      "veg": true,
+      "kidFriendly": false,
+      "shape": "18 mm flat ribbon",
+      "cookMinutes": 9,
+      "spice": 3,
+      "badge": "Highest iron",
+      "rating": 4.4,
+      "reviewCount": 528,
+      "masala": "Garlic Masala — toasted garlic, coriander, moderate red chilli",
+      "tagline": "5.8 mg iron a serving, 100% bajra, and the only gluten-free belt noodle we make.",
+      "description": "Pearl millet is iron-dense and structurally robust, which is the only reason a 100 percent millet ribbon this wide holds together at all — every other belt noodle we make needs wheat to bind it. Iron lands at 5.8 milligrams a serving, the highest figure anywhere in this catalogue. Expect a dark, earthy, assertive noodle; bajra is not a shy grain and this is not a subtle product. It is also slightly more fragile than our wheat-bound ribbons, so give it room in the pot and lift it out with tongs rather than tipping it hard into a colander. Toasted garlic masala, moderate heat at 3 out of 5.",
+      "healthBenefits": [
+        "5.8 mg iron per serving — the highest in our range",
+        "100% pearl millet with no wheat binder",
+        "7.2 g dietary fibre per serving",
+        "The only gluten-free belt noodle we make"
+      ],
+      "highlights": [
+        "100% bajra, gluten free",
+        "Highest iron in our range",
+        "18 mm wide ribbon",
+        "Serves 2",
+        "Ready in 9 minutes"
+      ],
+      "ingredients": "Pearl millet (bajra) flour 100%, salt, edible vegetable oil (rice bran), guar gum (INS 412), acidity regulator (INS 501(i)). Masala sachet: toasted garlic, coriander, red chilli, onion, salt, sugar, turmeric, black pepper, asafoetida.",
+      "allergens": "No gluten-containing cereal. Produced on a dedicated millet line; facility also handles wheat, milk and soy.",
+      "nutrition": {
+        "serving": "90 g (half pack)",
+        "energy": "324 kcal",
+        "protein": "11.6 g",
+        "carbs": "57.1 g",
+        "sugar": "1.5 g",
+        "fat": "4.1 g",
+        "fibre": "7.2 g",
+        "calcium": "78 mg",
+        "iron": "5.8 mg",
+        "sodium": "520 mg"
+      },
+      "cooking": [
+        "Boil 9 minutes in 2 L salted water — give the ribbons room.",
+        "Lift out with tongs rather than tipping into a colander; it is more fragile than a wheat-bound ribbon.",
+        "Toss with oil, the masala and a splash of cooking water.",
+        "Serve immediately."
+      ],
+      "shelfLife": "12 months",
+      "keywords": [
+        "bajra noodles",
+        "pearl millet noodles",
+        "iron rich noodles",
+        "gluten free belt noodles"
+      ],
+      "art": {
+        "pack": [
+          "#9C7A44",
+          "#332409"
+        ],
+        "accent": "#F5E63C",
+        "noodle": "#DCC698"
+      },
+      "variants": [
+        {
+          "sku": "ET-BMN-BJ-01",
+          "label": "Single pack",
+          "weight": "180 g",
+          "price": 95,
+          "mrp": 120,
+          "stock": true
+        },
+        {
+          "sku": "ET-BMN-BJ-03",
+          "label": "Pack of 3",
+          "weight": "540 g",
+          "price": 269,
+          "mrp": 360,
+          "stock": true,
+          "default": true
+        },
+        {
+          "sku": "ET-BMN-BJ-06",
+          "label": "Family pack of 6",
+          "weight": "1.08 kg",
+          "price": 509,
+          "mrp": 720,
+          "stock": true
+        }
+      ]
+    },
+    {
+      "slug": "little-millet-instant-noodles",
+      "name": "Little Millet Instant Noodles",
+      "collection": "instant",
+      "millet": "little",
+      "milletPercent": 100,
+      "glutenFree": true,
+      "veg": true,
+      "kidFriendly": false,
+      "shape": "Wavy strand",
+      "cookMinutes": 4,
+      "spice": 3,
+      "badge": null,
+      "rating": 4.4,
+      "reviewCount": 611,
+      "masala": "Chilli Garlic Masala — toasted garlic at 12%, Guntur chilli",
+      "tagline": "A soft, forgiving millet strand under a 12% toasted-garlic sachet.",
+      "description": "Little millet gives the softest, most forgiving strand of the five we mill — it does not go chalky if you are thirty seconds late to the pot, which makes it the easiest one to cook badly and still eat well. Fibre is strong at 7.6 grams a pack and iron at 4.0 milligrams. The masala is our chilli garlic build: twelve percent toasted garlic, ground coarse so it keeps its edge in the broth, with Guntur chilli providing a sharp rather than warm heat at 3 out of 5. If you have ever finished a bowl of noodles and immediately reached for the chilli flakes, start here.",
+      "healthBenefits": [
+        "7.6 g dietary fibre per pack",
+        "4.0 mg iron per pack",
+        "Air-dried rather than palm-oil fried — 3.2 g fat",
+        "Naturally gluten free — 100% little millet"
+      ],
+      "highlights": [
+        "100% little millet",
+        "12% toasted garlic masala",
+        "Air-dried, never fried",
+        "Gluten free",
+        "Ready in 4 minutes"
+      ],
+      "ingredients": "Little millet flour 100%, salt, acidity regulators (INS 501(i), INS 500(i)), guar gum (INS 412). Masala sachet: toasted garlic (12%), red chilli, coriander, salt, sugar, onion powder, black pepper, citric acid, asafoetida.",
+      "allergens": "No gluten-containing cereal. Produced on a dedicated millet line. Facility also handles milk and soy.",
+      "nutrition": {
+        "serving": "70 g (1 pack)",
+        "energy": "263 kcal",
+        "protein": "8.8 g",
+        "carbs": "45.6 g",
+        "sugar": "1.5 g",
+        "fat": "3.2 g",
+        "fibre": "7.6 g",
+        "calcium": "68 mg",
+        "iron": "4.0 mg",
+        "sodium": "630 mg"
+      },
+      "cooking": [
+        "Boil 320 ml water.",
+        "Cook the cake 4 minutes.",
+        "Stir in the masala off the heat.",
+        "A spoon of hot oil at the end makes the garlic bloom again."
+      ],
+      "shelfLife": "9 months",
+      "keywords": [
+        "little millet noodles",
+        "samai noodles",
+        "chilli garlic millet noodles",
+        "high fibre instant noodles"
+      ],
+      "art": {
+        "pack": [
+          "#E0431C",
+          "#6E1206"
+        ],
+        "accent": "#F5E63C",
+        "noodle": "#F3DCB0"
+      },
+      "variants": [
+        {
+          "sku": "ET-IMN-LT-01",
+          "label": "Single pack",
+          "weight": "70 g",
+          "price": 45,
+          "mrp": 55,
+          "stock": true
+        },
+        {
+          "sku": "ET-IMN-LT-04",
+          "label": "Pack of 4",
+          "weight": "280 g",
+          "price": 165,
+          "mrp": 220,
+          "stock": true,
+          "default": true
+        },
+        {
+          "sku": "ET-IMN-LT-12",
+          "label": "Family pack of 12",
+          "weight": "840 g",
+          "price": 469,
+          "mrp": 660,
+          "stock": true
+        }
+      ]
+    }
+  ]
+}

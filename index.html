@@ -1,1 +1,381 @@
-<h1>Eatto</h1>
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eatto — Noodles, Slurped Seriously</title>
+  <meta name="description" content="Ramen, Hakka, Udon, Pho, Soba and pan-fried noodles delivered hot. Build your own bowl at Eatto." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍜</text></svg>" />
+</head>
+<body>
+  <!-- scroll progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ambient background glows -->
+  <div class="ambient" aria-hidden="true">
+    <span class="glow glow--a"></span>
+    <span class="glow glow--b"></span>
+    <span class="glow glow--c"></span>
+    <div class="noise"></div>
+  </div>
+
+  <!-- ══ HEADER ══ -->
+  <header class="header" id="header">
+    <div class="shell header__inner">
+      <a href="#top" class="logo" aria-label="Eatto home">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <path class="logo__steam" d="M14 11c0-3 4-3 4-6M22 11c0-3 4-3 4-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M5 17h30c0 9-6.7 15-15 15S5 26 5 17Z" fill="url(#lg)"/>
+            <path d="M3 16.5h34" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            <defs><linearGradient id="lg" x1="5" y1="17" x2="35" y2="32">
+              <stop stop-color="#ff8a3d"/><stop offset="1" stop-color="#ffc93c"/>
+            </linearGradient></defs>
+          </svg>
+        </span>
+        <span class="logo__text">Eatto<i>.</i></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#menu" class="nav__link">Menu</a>
+        <a href="#builder" class="nav__link">Build a Bowl</a>
+        <a href="#why" class="nav__link">Why Eatto</a>
+        <a href="#reviews" class="nav__link">Reviews</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Search the menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" id="cartToggle" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16l-1.4 11.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8L4 7Z" stroke-linejoin="round"/><path d="M9 10V6a3 3 0 0 1 6 0v4" stroke-linecap="round"/></svg>
+          <span class="cart-badge" id="cartBadge" hidden>0</span>
+        </button>
+        <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══ HERO ══ -->
+  <main id="top">
+    <section class="hero">
+      <div class="shell hero__grid">
+        <div class="hero__copy">
+          <span class="pill reveal" data-reveal>
+            <span class="pill__dot"></span> Now delivering in 6 cities · 30 min or free
+          </span>
+
+          <h1 class="hero__title">
+            <span class="line" data-reveal>Every kind of</span>
+            <span class="line" data-reveal><em class="grad">noodle</em>,</span>
+            <span class="line" data-reveal>one deep bowl.</span>
+          </h1>
+
+          <p class="hero__sub" data-reveal>
+            Ramen simmered for 18 hours. Hakka tossed in a screaming wok. Cold soba,
+            silk-thin pho, thick truffle udon. Pick a bowl — or build your own from scratch.
+          </p>
+
+          <div class="hero__cta" data-reveal>
+            <a href="#menu" class="btn btn--primary btn--lg">
+              <span>Explore the menu</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#builder" class="btn btn--ghost btn--lg">Build your bowl</a>
+          </div>
+
+          <div class="hero__stats" data-reveal>
+            <div class="stat"><b class="count" data-count="128">0</b><span>k+ bowls served</span></div>
+            <div class="stat"><b class="count" data-count="16">0</b><span>noodle styles</span></div>
+            <div class="stat"><b class="count" data-count="30" data-suffix=" min">0</b><span>avg delivery</span></div>
+          </div>
+        </div>
+
+        <div class="hero__art" id="heroArt">
+          <div class="hero__ring hero__ring--1"></div>
+          <div class="hero__ring hero__ring--2"></div>
+          <div class="hero__bowl" id="heroBowl"></div>
+          <div class="float-chip float-chip--1"><span>🔥</span> Extra hot broth</div>
+          <div class="float-chip float-chip--2"><span>⏱</span> Ready in 12 min</div>
+          <div class="float-chip float-chip--3"><span>🌱</span> Vegan options</div>
+        </div>
+      </div>
+
+      <button class="scroll-hint" data-scroll-to="#menu" aria-label="Scroll to menu">
+        <span></span>
+      </button>
+    </section>
+
+    <!-- ══ MARQUEE ══ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marqueeTrack"></div>
+    </div>
+
+    <!-- ══ MENU ══ -->
+    <section class="section" id="menu">
+      <div class="shell">
+        <header class="section__head" data-reveal>
+          <div>
+            <span class="eyebrow">The Menu</span>
+            <h2 class="section__title">Pick your <em class="grad">poison</em>. Politely.</h2>
+          </div>
+          <p class="section__note">Every bowl is cooked to order and sealed hot. Filter it down to exactly what you want.</p>
+        </header>
+
+        <div class="chips" id="categoryChips" data-reveal></div>
+
+        <div class="toolbar" data-reveal>
+          <label class="search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
+            <input type="search" id="searchInput" placeholder="Search ramen, spicy, vegan…" autocomplete="off" />
+            <button class="search__clear" id="searchClear" hidden aria-label="Clear search">×</button>
+          </label>
+
+          <div class="toolbar__group">
+            <button class="toggle" id="vegToggle" aria-pressed="false">
+              <span class="toggle__dot"></span> Veg only
+            </button>
+
+            <div class="select">
+              <label for="spiceFilter">Heat</label>
+              <select id="spiceFilter">
+                <option value="all">Any</option>
+                <option value="mild">Mild (0–1)</option>
+                <option value="medium">Medium (2–3)</option>
+                <option value="hot">Hot (4–5)</option>
+              </select>
+            </div>
+
+            <div class="select">
+              <label for="sortSelect">Sort</label>
+              <select id="sortSelect">
+                <option value="popular">Popular</option>
+                <option value="rating">Top rated</option>
+                <option value="low">Price: low → high</option>
+                <option value="high">Price: high → low</option>
+                <option value="fast">Fastest</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <p class="result-count" id="resultCount"></p>
+        <div class="grid" id="productGrid"></div>
+        <div class="empty" id="emptyState" hidden>
+          <div class="empty__art">🍜</div>
+          <h3>No bowls match that</h3>
+          <p>Try loosening the heat filter or clearing your search.</p>
+          <button class="btn btn--ghost" id="resetFilters">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ BUILDER ══ -->
+    <section class="section section--builder" id="builder">
+      <div class="shell">
+        <header class="section__head" data-reveal>
+          <div>
+            <span class="eyebrow">Build a Bowl</span>
+            <h2 class="section__title">Your bowl, <em class="grad">your rules</em>.</h2>
+          </div>
+          <p class="section__note">Four quick choices. The price updates as you go.</p>
+        </header>
+
+        <div class="builder" data-reveal>
+          <div class="builder__steps" id="builderSteps"></div>
+
+          <aside class="builder__panel">
+            <div class="builder__bowl" id="builderBowl"></div>
+            <h3 id="builderName">Your Custom Bowl</h3>
+            <ul class="builder__summary" id="builderSummary"></ul>
+            <div class="builder__total">
+              <span>Total</span>
+              <b id="builderTotal">₹219</b>
+            </div>
+            <button class="btn btn--primary btn--block" id="builderAdd">
+              <span>Add to cart</span>
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ WHY ══ -->
+    <section class="section" id="why">
+      <div class="shell">
+        <header class="section__head" data-reveal>
+          <div>
+            <span class="eyebrow">Why Eatto</span>
+            <h2 class="section__title">Delivery that respects <em class="grad">the noodle</em>.</h2>
+          </div>
+        </header>
+
+        <div class="features">
+          <article class="feature" data-reveal>
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v4M12 21a7 7 0 0 0 7-7c0-4-3-6-3-9-2 2-3 3-3 5 0-1-1-2-2-3-1 3-6 4-6 9a7 7 0 0 0 7 5Z" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Broth, not shortcuts</h3>
+            <p>Bones and aromatics simmered 18 hours, every single morning. Never a cube, never a concentrate.</p>
+          </article>
+
+          <article class="feature" data-reveal>
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 17h16M6 17V9a6 6 0 0 1 12 0v8" stroke-linecap="round"/><path d="M3 20h18" stroke-linecap="round"/><path d="M12 3V1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Noodles packed dry</h3>
+            <p>Broth and noodles travel separately in sealed vessels. You combine them. Zero soggy arrivals.</p>
+          </article>
+
+          <article class="feature" data-reveal>
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>30 minutes or free</h3>
+            <p>If your bowl is late, it's on us. No forms, no arguments — the refund is automatic.</p>
+          </article>
+
+          <article class="feature" data-reveal>
+            <div class="feature__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.7-7-10a7 7 0 0 1 14 0c0 5.3-7 10-7 10Z" stroke-linejoin="round"/><circle cx="12" cy="11" r="2.5"/></svg>
+            </div>
+            <h3>Live kitchen tracking</h3>
+            <p>Watch your bowl go from wok to door, minute by minute, with the rider on a live map.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ REVIEWS ══ -->
+    <section class="section" id="reviews">
+      <div class="shell">
+        <header class="section__head" data-reveal>
+          <div>
+            <span class="eyebrow">Slurp Reports</span>
+            <h2 class="section__title">What the <em class="grad">regulars</em> say.</h2>
+          </div>
+        </header>
+        <div class="reviews" id="reviewList"></div>
+      </div>
+    </section>
+
+    <!-- ══ CTA ══ -->
+    <section class="section">
+      <div class="shell">
+        <div class="cta" data-reveal>
+          <div class="cta__glow"></div>
+          <h2>Get <em class="grad">₹150 off</em> your first bowl.</h2>
+          <p>Drop your email. We'll send the code and a heads-up when new bowls land. No spam, ever.</p>
+          <form class="cta__form" id="newsletterForm" novalidate>
+            <input type="email" id="newsletterEmail" placeholder="you@example.com" aria-label="Email address" required />
+            <button class="btn btn--primary" type="submit">Send my code</button>
+          </form>
+          <span class="cta__hint">Use code <b>FIRSTBOWL</b> at checkout for 15% off.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer">
+    <div class="shell footer__grid">
+      <div>
+        <a href="#top" class="logo logo--sm">
+          <span class="logo__text">Eatto<i>.</i></span>
+        </a>
+        <p class="footer__blurb">Noodles, slurped seriously. Cooked to order in six cities across India.</p>
+      </div>
+      <nav><h4>Menu</h4>
+        <a href="#menu" data-cat="ramen">Ramen</a>
+        <a href="#menu" data-cat="hakka">Hakka</a>
+        <a href="#menu" data-cat="udon">Udon</a>
+        <a href="#menu" data-cat="pho">Pho</a>
+      </nav>
+      <nav><h4>Company</h4>
+        <a href="#why">Our kitchens</a><a href="#reviews">Reviews</a><a href="#builder">Build a bowl</a><a href="#top">Careers</a>
+      </nav>
+      <nav><h4>Support</h4>
+        <a href="#top">Track order</a><a href="#top">Refund policy</a><a href="#top">Allergens</a><a href="#top">Contact</a>
+      </nav>
+    </div>
+    <div class="shell footer__base">
+      <span>© <span id="year"></span> Eatto Foods Pvt. Ltd. All rights reserved.</span>
+      <span class="footer__made">Made with 🔥 and too much garlic.</span>
+    </div>
+  </footer>
+
+  <!-- ══ CART DRAWER ══ -->
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping cart">
+    <header class="drawer__head">
+      <h3>Your bowl bag <span class="drawer__count" id="drawerCount">0</span></h3>
+      <button class="icon-btn" id="cartClose" aria-label="Close cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 6 12 12M18 6 6 18" stroke-linecap="round"/></svg>
+      </button>
+    </header>
+
+    <div class="drawer__free" id="freeShip"></div>
+
+    <div class="drawer__body" id="cartItems"></div>
+
+    <div class="drawer__empty" id="cartEmpty">
+      <div class="drawer__empty-art">🥡</div>
+      <h4>Nothing in the bag yet</h4>
+      <p>Your noodles are one tap away.</p>
+      <button class="btn btn--primary" id="cartBrowse">Browse the menu</button>
+    </div>
+
+    <footer class="drawer__foot" id="cartFoot">
+      <div class="coupon">
+        <input type="text" id="couponInput" placeholder="Coupon code" autocomplete="off" />
+        <button class="btn btn--ghost btn--sm" id="couponApply">Apply</button>
+      </div>
+      <dl class="totals">
+        <div><dt>Subtotal</dt><dd id="sumSubtotal">₹0</dd></div>
+        <div class="totals__row" id="discountRow" hidden><dt>Discount</dt><dd id="sumDiscount">−₹0</dd></div>
+        <div><dt>Delivery</dt><dd id="sumDelivery">₹0</dd></div>
+        <div class="totals__grand"><dt>Total</dt><dd id="sumTotal">₹0</dd></div>
+      </dl>
+      <button class="btn btn--primary btn--block btn--lg" id="checkoutBtn">
+        <span>Checkout</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </footer>
+  </aside>
+
+  <!-- ══ QUICK VIEW MODAL ══ -->
+  <div class="modal" id="quickView" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__panel" id="quickViewPanel"></div>
+  </div>
+
+  <!-- ══ CHECKOUT MODAL ══ -->
+  <div class="modal" id="checkoutModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__panel modal__panel--slim" id="checkoutPanel"></div>
+  </div>
+
+  <!-- ══ SEARCH SPOTLIGHT ══ -->
+  <div class="spotlight" id="spotlight" aria-hidden="true">
+    <div class="spotlight__box">
+      <div class="spotlight__field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
+        <input type="search" id="spotlightInput" placeholder="Search bowls, e.g. “spicy vegan”…" />
+        <kbd>Esc</kbd>
+      </div>
+      <div class="spotlight__results" id="spotlightResults"></div>
+    </div>
+  </div>
+
+  <div class="toasts" id="toasts"></div>
+  <button class="to-top" id="toTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

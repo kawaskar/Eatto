@@ -1,0 +1,34 @@
+Product photos required before submitting feeds to Google Merchant Center or
+Meta Commerce Manager. Both platforms reject SVG — supply 1200x1200 JPG or PNG,
+plain background, product filling ~80% of the frame, no overlaid text.
+
+Place these in assets/img/products/ and re-run build.py:
+
+  bajra-pearl-millet-belt-noodles-1.jpg
+  bajra-pearl-millet-belt-noodles-2.jpg
+  barnyard-millet-instant-noodles-1.jpg
+  barnyard-millet-instant-noodles-2.jpg
+  foxtail-millet-belt-noodles-1.jpg
+  foxtail-millet-belt-noodles-2.jpg
+  foxtail-millet-hakka-noodles-1.jpg
+  foxtail-millet-hakka-noodles-2.jpg
+  foxtail-millet-instant-noodles-1.jpg
+  foxtail-millet-instant-noodles-2.jpg
+  junior-millet-noodles-no-chilli-1.jpg
+  junior-millet-noodles-no-chilli-2.jpg
+  kodo-millet-hakka-noodles-1.jpg
+  kodo-millet-hakka-noodles-2.jpg
+  little-millet-instant-noodles-1.jpg
+  little-millet-instant-noodles-2.jpg
+  multi-millet-belt-noodles-1.jpg
+  multi-millet-belt-noodles-2.jpg
+  multi-millet-hakka-noodles-1.jpg
+  multi-millet-hakka-noodles-2.jpg
+  multi-millet-instant-noodles-1.jpg
+  multi-millet-instant-noodles-2.jpg
+  ragi-finger-millet-belt-noodles-1.jpg
+  ragi-finger-millet-belt-noodles-2.jpg
+  ragi-finger-millet-hakka-noodles-1.jpg
+  ragi-finger-millet-hakka-noodles-2.jpg
+  ragi-finger-millet-instant-noodles-1.jpg
+  ragi-finger-millet-instant-noodles-2.jpg

@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+Disallow: /checkout/
+Disallow: /thank-you/
+Disallow: /track-order/
+Disallow: /*?sku=
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+Sitemap: https://www.eatto.in/sitemap.xml

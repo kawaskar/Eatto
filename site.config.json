@@ -1,0 +1,78 @@
+{
+  "brand": "Eatto",
+  "legalName": "Eatto Foods Pvt. Ltd.",
+  "tagline": "Millet noodles kids actually finish",
+  "domain": "https://www.eatto.in",
+  "locale": "en_IN",
+  "language": "en",
+  "country": "IN",
+  "currency": "INR",
+  "currencySymbol": "₹",
+  "contact": {
+    "email": "hello@eatto.in",
+    "phone": "+91-80-4718-2200",
+    "whatsapp": "+918047182200",
+    "street": "Plot 14, Peenya Industrial Area, Phase II",
+    "city": "Bengaluru",
+    "region": "Karnataka",
+    "postalCode": "560058",
+    "country": "IN"
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/eatto.in",
+    "facebook": "https://www.facebook.com/eatto.in",
+    "youtube": "https://www.youtube.com/@eatto",
+    "x": "https://x.com/eatto_in"
+  },
+  "commerce": {
+    "freeShippingOver": 499,
+    "shippingFlat": 49,
+    "codFee": 25,
+    "returnsAccepted": false,
+    "damageClaimHours": 48,
+    "handlingDays": 1,
+    "transitDaysMin": 2,
+    "transitDaysMax": 5,
+    "gstPercent": 12,
+    "coupons": {
+      "MILLET10": 0.1,
+      "FIRST15": 0.15,
+      "FAMILY20": 0.2
+    }
+  },
+  "_comment_returns": "returnsAccepted:false emits schema.org MerchantReturnNotPermitted and a no-returns policy page. Damaged/wrong/missing items are still replaced — that is a fulfilment guarantee, not a return, and both Merchant Center and Indian consumer law expect it.",
+  "_comment_tracking": "Replace every REPLACE_ME before going live. Empty string = that platform stays disabled and no script is loaded.",
+  "tracking": {
+    "ga4MeasurementId": "G-REPLACE_ME",
+    "googleAdsId": "AW-REPLACE_ME",
+    "googleAdsPurchaseLabel": "REPLACE_ME_PURCHASE_LABEL",
+    "googleAdsAddToCartLabel": "REPLACE_ME_ATC_LABEL",
+    "googleAdsLeadLabel": "REPLACE_ME_LEAD_LABEL",
+    "metaPixelId": "REPLACE_ME_PIXEL_ID",
+    "gtmContainerId": "",
+    "googleSiteVerification": "REPLACE_ME_SEARCH_CONSOLE_TOKEN",
+    "facebookDomainVerification": "REPLACE_ME_META_DOMAIN_TOKEN",
+    "merchantCenterId": "REPLACE_ME_MC_ID",
+    "consentRequired": true,
+    "enhancedConversions": true,
+    "debug": false
+  },
+  "feed": {
+    "googleProductCategory": "422 - Food, Beverages & Tobacco > Food Items > Pasta & Noodles",
+    "fbProductCategory": "food_and_drink > food > pasta_and_noodles",
+    "condition": "new",
+    "ageGroup": "adult",
+    "shippingLabel": "standard-in",
+    "identifierExists": false
+  },
+  "seo": {
+    "titleSuffix": " | Eatto",
+    "defaultOgImage": "/assets/img/og-default.jpg",
+    "twitterHandle": "@eatto_in",
+    "themeColor": "#ffffff",
+    "brandOrange": "#E8541F",
+    "brandYellow": "#F5E63C"
+  },
+  "_comment_claims": "Health copy across the site stays descriptive (composition, fibre, protein, glycaemic index) and never claims to treat, prevent or cure anything. Disease claims on food breach FSSAI advertising rules AND get Google/Meta ad accounts restricted. Keep it that way.",
+  "disclaimer": "Nutritional information is per the stated serving and sourced from batch lab reports. Millet noodles are a wholegrain food, not a medical product, and are not intended to diagnose, treat, cure or prevent any disease."
+}
