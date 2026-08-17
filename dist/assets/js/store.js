@@ -190,8 +190,12 @@
     $$('[data-add]').forEach(btn => {
       const line = cart.find(l => l.sku === btn.dataset.add);
       btn.classList.toggle('is-in-cart', !!line);
-      const label = btn.querySelector('.add-btn__label');
-      if (label) label.textContent = line ? `In cart (${line.qty})` : 'Add';
+      const label = btn.querySelector('.addbtn__label');
+      if (label) label.textContent = line ? `In cart, ${line.qty}` : 'Add to cart';
+      if (btn.classList.contains('addbtn')) {
+        const name = btn.closest('.card')?.dataset.name || 'product';
+        btn.setAttribute('aria-label', line ? `${name} in cart, quantity ${line.qty}. Add another` : `Add ${name} to cart`);
+      }
     });
   }
 
@@ -293,6 +297,34 @@
     }
 
     $$('[data-reveal]').forEach(el => revealIO.observe(el));
+    initCarousels();
+  }
+
+  /* ── horizontal product rails ────────────────────────── */
+  function initCarousels() {
+    $$('[data-carousel]').forEach(root => {
+      const track = $('.carousel__track', root);
+      const navs = $$('.carousel__nav', root);
+      if (!track) return;
+
+      const step = () => {
+        const card = $('.card', track);
+        return card ? card.getBoundingClientRect().width + 24 : track.clientWidth * .8;
+      };
+      const sync = () => {
+        const max = track.scrollWidth - track.clientWidth - 2;
+        navs.forEach(n => {
+          const back = +n.dataset.dir < 0;
+          n.disabled = back ? track.scrollLeft <= 2 : track.scrollLeft >= max;
+        });
+      };
+      navs.forEach(n => n.addEventListener('click', () => {
+        track.scrollBy({ left: +n.dataset.dir * step() * 2, behavior: reduced ? 'auto' : 'smooth' });
+      }));
+      track.addEventListener('scroll', sync, { passive: true });
+      addEventListener('resize', sync);
+      sync();
+    });
   }
 
   /* ── product grid interactions ───────────────────────── */

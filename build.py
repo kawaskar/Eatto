@@ -175,6 +175,15 @@ def unit_price(v):
     return f"{SYM}{v['price'] / g * 100:.0f} / 100 g"
 
 
+def tint(hex_colour, strength=0.16):
+    """Pastel wash for a product tile, mixed from the pack's own colour so the
+    grid reads as one family instead of arbitrary pastels."""
+    h = hex_colour.lstrip("#")
+    r, g, b = (int(h[i:i + 2], 16) for i in (0, 2, 4))
+    mix = lambda c: round(c * strength + 255 * (1 - strength))
+    return f"#{mix(r):02x}{mix(g):02x}{mix(b):02x}"
+
+
 def build_pack_svg(p):
     a = p["art"]
     top, bot = a["pack"]
@@ -707,41 +716,35 @@ def product_card(p, lazy=True):
     off = discount_pct(v)
     m = millet(p)
     stock = in_stock(p)
-    badges = ""
-    if p.get("kidFriendly"):
-        badges += '<span class="tag tag--kids">Kids</span>'
-    if p.get("badge"):
-        badges += f'<span class="tag {"tag--hot" if p["spice"] >= 4 else "tag--brand"}">{e(p["badge"])}</span>'
-    if p.get("glutenFree"):
-        badges += '<span class="tag tag--gf">Gluten free</span>'
-    if not stock:
-        badges += '<span class="tag tag--out">Sold out</span>'
 
-    cta = (f'<button class="btn btn--add" data-add="{e(v["sku"])}">'
-           f'{icon("plus", "i i--sm")}<span class="add-btn__label">Add to cart</span></button>'
-           if stock else '<span class="btn btn--add is-out">Sold out</span>')
+    flag = ""
+    if p.get("kidFriendly"):
+        flag = '<span class="card__flag card__flag--kids">Kids</span>'
+    elif p.get("glutenFree"):
+        flag = '<span class="card__flag card__flag--gf">Gluten free</span>'
+
+    cta = (f'<button class="addbtn" data-add="{e(v["sku"])}" '
+           f'aria-label="Add {e(p["name"])} to cart">{icon("plus", "i i--sm")}'
+           f'<span class="addbtn__label sr-only">Add to cart</span></button>'
+           if stock else '<span class="addbtn is-out" aria-hidden="true">—</span>')
 
     return f"""
 <article class="card" data-reveal data-slug="{e(p['slug'])}" data-sku="{e(v['sku'])}"
          data-name="{e(p['name'])}" data-price="{v['price']}" data-category="{e(COL_BY_ID[p['collection']]['name'])}">
-  <a class="card__media" href="/p/{e(p['slug'])}/" tabindex="-1" aria-hidden="true">
+  <a class="card__media" href="/p/{e(p['slug'])}/" tabindex="-1" aria-hidden="true"
+     style="--tint:{tint(p['art']['pack'][0])}">
+    {f'<span class="card__off">{off}% off</span>' if off >= 10 else ''}
+    {flag}
     <img src="{pack_src(p)}" alt="" width="200" height="250"{' loading="lazy"' if lazy else ''} decoding="async">
-    <div class="card__badges">{badges}</div>
   </a>
   <div class="card__body">
-    <p class="card__eyebrow">{p['milletPercent']}% {e(m['name'])} · {e(COL_BY_ID[p['collection']]['shortName'])}</p>
     <h3 class="card__name"><a href="/p/{e(p['slug'])}/">{e(p['name'])}</a></h3>
-    <p class="card__rating">{icon('star', 'i i--xs')} <b>{p['rating']}</b> <span>({p['reviewCount']:,})</span></p>
-    <ul class="card__facts">
-      <li><b>{e(p['nutrition']['fibre'])}</b> fibre</li>
-      <li><b>{e(p['nutrition']['protein'])}</b> protein</li>
-      <li>{'Heat ' + str(p['spice']) + '/5' if p['spice'] else 'No chilli'}</li>
-    </ul>
+    <p class="card__sub">{p['milletPercent']}% {e(m['name'])} · {e(v['label'])}, {e(v['weight'])}</p>
     <div class="card__buy">
-      <div class="card__pricing">
+      <span class="card__pricing">
         <span class="price"><b>{money(v['price'])}</b>{f'<s>{money(v["mrp"])}</s>' if off >= 5 else ''}</span>
-        <span class="card__unit">{unit_price(v)} · {e(v['label'])}</span>
-      </div>
+        <span class="card__unit">{unit_price(v)}</span>
+      </span>
       {cta}
     </div>
   </div>
@@ -790,6 +793,19 @@ def millet_cards():
 # ──────────────────────────────────────────────────────────────
 # pages
 # ──────────────────────────────────────────────────────────────
+def carousel(products, label):
+    return f"""
+<div class="carousel" data-carousel>
+  <button class="carousel__nav carousel__nav--prev" data-dir="-1" aria-label="Previous {e(label)}">{icon('chev')}</button>
+  <div class="carousel__track" role="group" aria-label="{e(label)}">{grid_items(products)}</div>
+  <button class="carousel__nav carousel__nav--next" data-dir="1" aria-label="Next {e(label)}">{icon('chev')}</button>
+</div>"""
+
+
+def grid_items(products):
+    return "".join(product_card(x, lazy=(i >= 4)) for i, x in enumerate(products))
+
+
 def plp_controls(show_categories=True):
     """Baymard: only 20% of sites keep applied filters visible in the results view,
     and users lose orientation without them. #appliedFilters is populated by store.js."""
@@ -828,23 +844,24 @@ def plp_controls(show_categories=True):
 
 
 def page_home():
-    best = sorted(PRODUCTS, key=lambda p: -p["reviewCount"])[:4]
+    best = sorted(PRODUCTS, key=lambda x: -x["reviewCount"])[:8]
     title = f"{BRAND} — Millet Noodles with Masala | Instant, Hakka & Belt"
     desc = ("Buy millet noodles online. Instant, Hakka and belt noodles in foxtail, ragi and multi "
             "millet, with masala sachets. No maida, no palm oil, no added MSG.")
     hero_p = next((x for x in PRODUCTS if x["slug"] == "multi-millet-instant-noodles"), PRODUCTS[0])
+    fam = next((v for v in hero_p["variants"] if "12" in v["label"]), default_variant(hero_p))
 
     cats = ""
     for c in COLLECTIONS:
         items = [x for x in PRODUCTS if x["collection"] == c["id"]]
         lo = min(min(v["price"] for v in x["variants"]) for x in items)
         cats += f"""
-      <a class="ctile" href="/collections/{e(c['slug'])}/" data-reveal>
+      <a class="ctile" href="/collections/{e(c['slug'])}/" data-reveal
+         style="--tint:{tint(items[0]['art']['pack'][0])}">
         <span class="ctile__art"><img src="{pack_src(items[0])}" alt="" width="200" height="250" loading="lazy"></span>
         <span class="ctile__body">
-          <b>{e(c['name'])}</b>
+          <b>{e(c['shortName'])} noodles</b>
           <span class="ctile__meta">{len(items)} products · from {money(lo)}</span>
-          <span class="ctile__note">{e(c['intro'][:78])}…</span>
         </span>
         <span class="ctile__go">{icon('arrow')}</span>
       </a>"""
@@ -888,79 +905,73 @@ def page_home():
                 ) + site_header() + f"""
 <main id="main">
 
-<section class="hero">
-  <div class="shell hero__grid">
+<section class="herocard">
+  <div class="shell herocard__top">
     <div class="hero__copy">
-      <p class="eyebrow">Wholegrain millet noodles</p>
-      <h1 class="hero__title">The noodles children ask for, made of <em class="mark">millet</em>.</h1>
-      <p class="hero__sub">
-        Instant, Hakka and belt noodles milled from seven millets, with the masala sachet already
-        in the pack. Air-dried instead of fried, and never made with maida.
-      </p>
-      <div class="hero__cta">
-        <a href="/shop/" class="btn btn--primary btn--lg">Shop all noodles {icon('arrow', 'i i--sm')}</a>
-        <a href="/millet-noodles-for-kids/" class="btn btn--ghost btn--lg">Noodles for kids</a>
-      </div>
+      <h1 class="hero__title">From millet<br>to your kitchen</h1>
+      <p class="hero__sub">Instant, Hakka and belt noodles milled from seven wholegrain millets —
+      with the masala sachet already in the pack.</p>
+      <a class="btn-pill" href="/shop/">
+        <span>Shop now</span>
+        <span class="btn-pill__knob">{icon('cart', 'i i--sm')}</span>
+      </a>
       <dl class="hero__stats">
-        <div><dt>Up to</dt><dd>8.9 g</dd><dt>fibre per serving</dt></div>
-        <div><dt>Up to</dt><dd>13.4 g</dd><dt>protein per serving</dt></div>
-        <div><dt>From</dt><dd>3 g</dd><dt>fat, never fried</dt></div>
+        <div><dd>8.9 g</dd><dt>fibre per serving</dt></div>
+        <div><dd>13.4 g</dd><dt>protein per serving</dt></div>
+        <div><dd>0%</dd><dt>maida, ever</dt></div>
       </dl>
     </div>
+
     <figure class="hero__art">
       <img src="{pack_src(hero_p)}" width="200" height="250" fetchpriority="high" decoding="async"
            alt="{e(hero_p['name'])} pack with masala sachet included">
+      <figcaption class="promo">
+        <span class="promo__icon" style="--tint:{tint(hero_p['art']['pack'][0])}">
+          <img src="{pack_src(hero_p)}" alt="" width="200" height="250" loading="lazy"></span>
+        <span class="promo__text">
+          <b>Save {discount_pct(fam)}%</b>
+          <span>{e(fam['label'])} · {money(fam['price'])}. Code FAMILY20.</span>
+        </span>
+      </figcaption>
     </figure>
   </div>
-</section>
 
-<section class="section section--tight">
-  <div class="shell">
-    <header class="section__head" data-reveal>
-      <div>
-        <p class="eyebrow">Shop by shape</p>
-        <h2 class="section__title">Three shapes, one grain</h2>
-      </div>
-      <a href="/shop/" class="link-more">View all {len(PRODUCTS)} products {icon('arrow', 'i i--sm')}</a>
+  <div class="shell herocard__rail">
+    <header class="rail__head">
+      <h2>Bestsellers</h2>
+      <a href="/shop/" class="link-more">View all {len(PRODUCTS)} {icon('arrow', 'i i--sm')}</a>
     </header>
-    <div class="ctiles">{cats}</div>
+    {carousel(best, 'bestselling noodles')}
   </div>
 </section>
 
 <section class="section section--tight">
   <div class="shell">
     <header class="section__head" data-reveal>
-      <div>
-        <p class="eyebrow">Bestsellers</p>
-        <h2 class="section__title">What families reorder</h2>
-      </div>
-      <a href="/shop/" class="link-more">Shop all {icon('arrow', 'i i--sm')}</a>
+      <div><p class="eyebrow">Shop by shape</p><h2 class="section__title">Three shapes, one grain</h2></div>
     </header>
-    <div class="grid">{grid(best, lazy_from=2)}</div>
+    <div class="ctiles">{cats}</div>
   </div>
 </section>
 
 <section class="section section--band">
   <div class="shell">
     <header class="section__head" data-reveal>
-      <div>
-        <p class="eyebrow">The honest comparison</p>
-        <h2 class="section__title">What actually changes</h2>
-      </div>
+      <div><p class="eyebrow">The honest comparison</p><h2 class="section__title">What actually changes</h2></div>
       <a href="/millet-health-benefits/" class="link-more">Full breakdown {icon('arrow', 'i i--sm')}</a>
     </header>
     <div data-reveal>{compare_table()}</div>
   </div>
 </section>
 
-<section class="section">
+<section class="section section--tight">
   <div class="shell">
     <div class="kidband" data-reveal>
       <div class="kidband__copy">
         <p class="eyebrow">For children</p>
         <h2 class="section__title">An alternative that doesn't start an argument</h2>
-        <p>Children are going to eat noodles. The Junior pack has no chilli at all, 40% less salt,
-        and strands cut short for small forks — on the same 100% millet flour as our bestseller.</p>
+        <p>The Junior pack has no chilli at all, 40% less salt, and strands cut short for small
+        forks — on the same 100% millet flour as our bestseller.</p>
         <a href="/millet-noodles-for-kids/" class="btn btn--primary">See the kids' range {icon('arrow', 'i i--sm')}</a>
       </div>
       <div class="kidband__grid">{grid(KID_PRODUCTS[:2], lazy_from=0)}</div>
@@ -971,10 +982,7 @@ def page_home():
 <section class="section section--tight">
   <div class="shell">
     <header class="section__head" data-reveal>
-      <div>
-        <p class="eyebrow">What's not in it</p>
-        <h2 class="section__title">The list we're proudest of</h2>
-      </div>
+      <div><p class="eyebrow">What's not in it</p><h2 class="section__title">The list we're proudest of</h2></div>
     </header>
     <div class="nots">{nots_html}</div>
   </div>
